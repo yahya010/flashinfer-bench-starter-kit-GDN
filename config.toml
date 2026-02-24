@@ -1,8 +1,9 @@
 [solution]
-name = "my-team-solution-v1"      # Solution name
-definition = "fused_moe"          # Track: fused_moe | sparse_attention | gated_delta_net
-author = "team-name"              # Team/author name
+name = "makora-4-4-8-adapted"
+definition = "gdn_decode_qk4_v8_d128_k_last"
+author = "yahya"
 
 [build]
-language = "triton"               # triton | cuda
-entry_point = "kernel"            # Kernel function name
+language = "triton"
+source_dir = "solution_makora/triton"
+entry_point = "kernel.py::run"
