@@ -1,9 +1,9 @@
 [solution]
-name = "makora-4-4-8-adapted"
+name = "claude-decode-448"
 definition = "gdn_decode_qk4_v8_d128_k_last"
 author = "yahya"
 
 [build]
 language = "triton"
-source_dir = "solution_makora/triton"
+source_dir = "solution_claude/triton"
 entry_point = "kernel.py::run"
