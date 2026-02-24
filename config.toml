@@ -1,9 +1,9 @@
 [solution]
-name = "claude-decode-448"
+name = "leaderboard-decode-448"
 definition = "gdn_decode_qk4_v8_d128_k_last"
 author = "yahya"
 
 [build]
 language = "triton"
-source_dir = "solution_claude/triton"
+source_dir = "solution_leaderboard/triton"
 entry_point = "kernel.py::run"
